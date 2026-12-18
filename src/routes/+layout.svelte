@@ -1,13 +1,24 @@
 <script lang="ts">
 	import './layout.css';
-	import favicon from '#lib/assets/favicon.svg';
+	import '@fontsource/coiny';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
 </script>
 
-<svelte:head>
-	<link rel="icon" href={favicon} />
-</svelte:head>
+<main>
+	{@render children()}
+</main>
 
-{@render children()}
+<style lang="postcss">
+	@reference "#layout";
+
+	:global(body) {
+		font-family: 'Coiny', system-ui;
+		font-weight: 400;
+	}
+
+	main {
+		@apply flex h-svh w-svw bg-pink-50/90 text-rose-950;
+	}
+</style>
