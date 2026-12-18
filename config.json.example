@@ -1,0 +1,13 @@
+{
+  "title": "My Links",
+  "imageUrl": "https://avatars.slack-edge.com/2026-11-30/12747473586022_815494fa29ef7175c0db_512.jpg",
+  "name": "Air Li",
+  "about": "A high school student passionate with Technologies, primarily focuses on Full-stack Web Development.",
+  "links": [
+    {
+      "name": "GitHub Profile",
+      "icon": "github",
+      "url": "https://github.com/AirLi1507"
+    }
+  ]
+}
