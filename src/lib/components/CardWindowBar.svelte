@@ -5,8 +5,12 @@
 <div class="windowBar">
 	<span id="windowTitle">{title}</span>
 	<span class="deco ml-auto">_</span>
-	<span class="deco pt-1.5!">■</span>
-	<span class="deco pt-1.5!">⨯</span>
+	<span class="deco">
+		<span class="block translate-y-0.5">■</span>
+	</span>
+	<span class="deco">
+		<span class="block translate-y-0.5">⨯</span>
+	</span>
 </div>
 
 <style lang="postcss">
