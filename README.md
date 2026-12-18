@@ -21,4 +21,24 @@ In order to use this project as a replacement of Linktree, there are quite a few
 ```bash
 bun install
 ```
+
+2. Edit `config.json` and put your own profile picture.
+
+```bash
+cp config.json.example config.json
+vim config.json
+
+# Optional: Use a static image file instead.
+cp your_image.png static/assets/pfp.png
+```
+
+3. Build the site
+
+```bash
+bun run build
+```
+
+4. Host it
+
+The generated static site is at `build/`. You can host them using any static site hosting service.
 ```
