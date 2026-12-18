@@ -5,7 +5,7 @@
 </script>
 
 <a href={url} rel="external" target="_blank">
-	<Icon size={32} />
+	<Icon class="size-6 md:size-8" />
 	<span>{name}</span>
 </a>
 
@@ -27,7 +27,7 @@
 	}
 
 	a {
-		@apply flex w-full scale-0 items-center justify-center gap-2 rounded-3xl border-2 bg-yellow-200 p-2 text-2xl duration-200 hover:w-[105%] hover:py-3;
+		@apply flex w-full scale-0 items-center justify-center gap-2 rounded-3xl border-2 bg-yellow-200 p-2 text-xl duration-200 hover:w-[105%] hover:py-3 md:text-2xl;
 		animation: enter 0.25s forwards normal ease-in;
 		&:nth-of-type(1) {
 			@apply mt-auto;
