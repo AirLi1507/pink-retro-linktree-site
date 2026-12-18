@@ -41,4 +41,3 @@ bun run build
 4. Host it
 
 The generated static site is at `build/`. You can host them using any static site hosting service.
-```
