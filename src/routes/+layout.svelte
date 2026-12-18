@@ -2,9 +2,14 @@
 	import './layout.css';
 	import '@fontsource/coiny';
 	import type { LayoutProps } from './$types';
+	import { name } from '#lib/data.ts';
 
 	let { children }: LayoutProps = $props();
 </script>
+
+<svelte:head>
+	<meta name="description" content={`The personal landing page of ${name}.`} />
+</svelte:head>
 
 <main>
 	{@render children()}
