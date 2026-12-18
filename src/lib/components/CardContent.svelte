@@ -3,7 +3,7 @@
 </script>
 
 <section>
-	<img src={imageUrl || '/assets/pfp.png'} alt="Profile Picture" />
+	<img src={imageUrl || '/assets/pfp.png'} alt="{name}'s profile" />
 	<span>{name}</span>
 	<p>{about}</p>
 </section>
