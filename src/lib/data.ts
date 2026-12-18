@@ -21,6 +21,7 @@ const iconMap: Record<string, Icon> = {
 };
 
 const title: string = config.title;
+const imageUrl: string = config.imageUrl;
 const name: string = config.name;
 const about: string = config.about;
 const links: { name: string; icon: Icon; url: string }[] = config.links.map(i => ({ name: i.name, icon: iconMap[i.icon], url: i.url }));
@@ -29,6 +30,7 @@ if (!title || !name || !about || !links) throw new Error("Invalid configuration!
 
 export {
   title,
+  imageUrl,
   name,
   about,
   links

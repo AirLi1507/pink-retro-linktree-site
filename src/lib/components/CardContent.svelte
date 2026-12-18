@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { about, name } from '#lib/data.ts';
+	import { about, imageUrl, name } from '#lib/data.ts';
 </script>
 
 <section>
-	<img src="" alt="Profile Picture" />
+	<img src={imageUrl || '/assets/pfp.png'} alt="Profile Picture" />
 	<span>{name}</span>
 	<p>{about}</p>
 </section>
