@@ -19,6 +19,6 @@
 	}
 
 	main {
-		@apply flex h-svh w-svw bg-pink-50/90 text-rose-950;
+		@apply flex h-svh w-svw flex-col items-center justify-center bg-pink-50/90 text-rose-950;
 	}
 </style>

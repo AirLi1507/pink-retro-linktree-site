@@ -26,10 +26,12 @@
 	<title>{name} - {title}</title>
 </svelte:head>
 
-<Card>
-	<CardWindowBar />
-	<CardContent />
-	{#each socialList as link (link)}
-		<LinkButton name={link.name} icon={link.icon} url={link.url} />
-	{/each}
-</Card>
+<div class="m-auto flex h-svh flex-col justify-center">
+	<Card>
+		<CardWindowBar />
+		<CardContent />
+		{#each socialList as link (link)}
+			<LinkButton name={link.name} icon={link.icon} url={link.url} />
+		{/each}
+	</Card>
+</div>
