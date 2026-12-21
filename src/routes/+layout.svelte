@@ -2,12 +2,13 @@
 	import './layout.css';
 	import '@fontsource/coiny';
 	import type { LayoutProps } from './$types';
-	import { name } from '#lib/data.ts';
+	import { imageUrl, name } from '#lib/data.ts';
 
 	let { children }: LayoutProps = $props();
 </script>
 
 <svelte:head>
+	<link rel="icon" type="image/x-icon" href={imageUrl || '/assets/pfp.png'} />
 	<meta name="description" content={`The personal landing page of ${name}.`} />
 </svelte:head>
 
