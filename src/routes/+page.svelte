@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Card from '#lib/components/Card.svelte';
 	import CardContent from '#lib/components/CardContent.svelte';
-	import CardWindowBar from '#lib/components/CardWindowBar.svelte';
+	import CardTitleBar from '#lib/components/CardTitleBar.svelte';
 	import LinkButton from '#lib/components/LinkButton.svelte';
 	import { links, name, title } from '#lib/data.ts';
 	import { browser } from '$app/env';
@@ -28,7 +28,7 @@
 
 <div class="m-auto flex h-svh flex-col justify-center">
 	<Card>
-		<CardWindowBar />
+		<CardTitleBar />
 		<CardContent />
 		{#each socialList as link (link)}
 			<LinkButton name={link.name} icon={link.icon} url={link.url} />
