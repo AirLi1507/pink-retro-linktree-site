@@ -48,3 +48,7 @@ bun run build
 4. Host it
 
 The generated static site is at `build/`. You can host them using any static site hosting service.
+
+## AI Disclosure
+
+No AI is used in this project, all the researches and code are done on my own.
