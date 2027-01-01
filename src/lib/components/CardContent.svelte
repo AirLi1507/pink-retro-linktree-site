@@ -1,9 +1,10 @@
 <script lang="ts">
 	import { about, imageUrl, name } from '#lib/data.ts';
+	import { resolve } from '$app/paths';
 </script>
 
 <section>
-	<img src={imageUrl || '/assets/pfp.png'} alt="{name}'s profile" />
+	<img src={imageUrl || resolve('/assets/pfp.png')} alt="{name}'s profile" />
 	<span>{name}</span>
 	<p>{about}</p>
 </section>
